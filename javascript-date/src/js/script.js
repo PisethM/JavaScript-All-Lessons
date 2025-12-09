@@ -1,0 +1,24 @@
+const date = new Date("10-08-2025");
+console.log(date.valueOf());
+const date2 = new Date();
+console.log(date2.toISOString());
+console.log(date2.getFullYear());
+console.log(date2.getDate());
+console.log(date2.getHours());
+console.log(date2.getMinutes());
+console.log(date2.getSeconds());
+console.log(date2.getMilliseconds());
+console.log(date2.getUTCDate());
+console.log(date2.toUTCString());
+console.log(date2.getVarDate);
+console.log(date2.toDateString());
+console.log(date2.toTimeString());
+console.log(date2.toLocaleDateString());
+console.log(date2.toLocaleTimeString());
+console.log(date2.toLocaleString());
+console.log(date2.toString());
+
+const email = "pisethmao2002@gmail.com";
+const pattern = /^[\w.-]+@[\w.-]+\.\w+$/;
+const pattern2 = new RegExp(/^[\w.-]+@[\w.-]+\.\w+$/);
+console.log(pattern2.test("pisethmao2002@gmail.com"));
